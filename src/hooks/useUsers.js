@@ -11,7 +11,7 @@ export default function useUsers() {
         await userService.updateUser(id, data)
     }
 
-    const removeUser = async () => {
+    const removeUser = async (id) => {
         await userService.deleteUser(id)
     }
 

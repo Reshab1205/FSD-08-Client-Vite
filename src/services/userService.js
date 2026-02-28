@@ -19,5 +19,5 @@ export const updateUser = async (id, data) => {
 }
 
 export const deleteUser = async (id) => {
-  return axios.delete(`${API_URL}/users/delete/${id}`)
+  return axios.delete(`${API_URL}/user/delete/${id}`)
 }
